@@ -11,3 +11,5 @@ make test
 ```
 
 `make data` writes the clean readings to `data/processed/readings.csv`, the bad ones with a reason to `data/processed/rejected_readings.csv` and the counts to `reports/data_quality.json`.
+
+`make baseline` splits the readings by date and writes the score of today's alarm rule to `reports/warning/`.
