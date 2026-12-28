@@ -2,7 +2,7 @@
 # Add your own targets below (for example: describe, split, baseline, train, test-once).
 PY ?= $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || ([ -x .venv/Scripts/python.exe ] && echo .venv/Scripts/python.exe) || echo python3)
 
-.PHONY: setup doctor data test baseline
+.PHONY: setup doctor data test baseline train
 
 setup:            ## make a virtual environment and install the libraries
 	python3 -m venv .venv || python -m venv .venv
@@ -20,3 +20,6 @@ test:             ## run every test, the same way GitHub Actions does
 
 baseline:         ## split by date and score today's alarm rule
 	$(PY) -m src.alarm_rule
+
+train:            ## compare two forests and score the better one on the test readings
+	$(PY) -m src.train_model

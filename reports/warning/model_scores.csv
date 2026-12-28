@@ -1,0 +1,3 @@
+name,alarms,caught_pct,false_alarms
+rule,56,14.6,44
+model,56,56.1,10

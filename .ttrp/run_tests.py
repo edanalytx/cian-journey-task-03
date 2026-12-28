@@ -21,3 +21,5 @@ print(f'TTRP-TESTS passed={passed} failed={failed}')
 if passed == 0:
     print('No test passed. Add your tests under tests/ (files named test_*.py).')
 sys.exit(1 if code not in (0,) or failed or passed == 0 else 0)
+
+# local change: shorter output
