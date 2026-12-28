@@ -1,0 +1,11 @@
+machine_code,machine_name
+M11,Filler 1
+M33,Filler 2
+M63,Capper 1
+M25,Capper 2
+M12,Labeller
+M20,Washer
+M75,Conveyor 1
+M77,Conveyor 2
+M54,Packer
+M44,Compressor
