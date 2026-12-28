@@ -23,3 +23,4 @@ baseline:         ## split by date and score today's alarm rule
 
 train:            ## compare two forests and score the better one on the test readings
 	$(PY) -m src.train_model
+	$(PY) -m src.alarm_plan

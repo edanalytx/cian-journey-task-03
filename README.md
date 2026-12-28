@@ -15,3 +15,7 @@ make test
 `make baseline` splits the readings by date and writes the score of today's alarm rule to `reports/warning/`.
 
 `make train` compares two random forests on the training readings and scores the better one once on the test readings.
+
+## How to rebuild
+
+`make data baseline train` rebuilds every table and both charts from `data/raw/`. The plan is in `reports/alarm_plan.md`.

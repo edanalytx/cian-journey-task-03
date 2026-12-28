@@ -1,0 +1,7 @@
+read_on,machine_code,machine_name,risk_pct,stop_soon
+2025-08-01,M1,Filler,10.0,No
+2025-08-01,M2,Washer,60.0,Yes
+2025-08-02,M2,Washer,20.0,No
+2025-08-02,M1,Filler,20.0,No
+2025-08-03,M1,Filler,70.0,Yes
+2025-08-03,M2,Washer,5.0,No
